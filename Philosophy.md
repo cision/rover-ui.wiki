@@ -1,4 +1,5 @@
 # What is RoverUI for
+RoverUI houses the business-agnostic presentational component building blocks of the Everest platform.
 
 # What ROI are we chasing?
 
@@ -11,3 +12,4 @@ Keep appearance consistent more easily in the future by all using the same libra
 Pass through as much of custom props / appearance / behavior as possible, so consumers can use components flexibly.
 
 # Criteria for moving a TK-UI component to RoverUI
+Any purely presentational component that can be teased out of TK-UI should be.
